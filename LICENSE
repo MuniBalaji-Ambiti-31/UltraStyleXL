@@ -1,0 +1,66 @@
+ULTRASTYLEXL RESTRICTED LICENSE (VIEW-ONLY / NO-USE)
+
+Copyright (c) 2025 Muni Balaji Ambiti
+All rights reserved.
+
+IMPORTANT: THIS IS NOT AN OPEN-SOURCE LICENSE.
+You are permitted to VIEW this repository for academic evaluation and reference only.
+Any other use is strictly prohibited unless you obtain prior written permission from the copyright holder.
+
+1) DEFINITIONS
+"Software" means the contents of this repository, including but not limited to:
+source code, scripts, configuration, documentation, trained weights (LoRA), prompts, datasets (if any),
+and all associated files.
+
+"Use" includes, without limitation:
+- copying, cloning, downloading, installing, running, executing, compiling, or deploying
+- training, fine-tuning, or generating outputs with the code or weights
+- modifying, adapting, translating, or creating derivative works
+- distributing, sublicensing, publishing, or making available to any third party
+- incorporating any portion into other software, products, or services
+- commercial or non-commercial exploitation of any kind
+
+2) PERMITTED ACTIVITY (VIEW-ONLY)
+You may:
+- view the repository content in a browser
+- read the documentation for learning and academic evaluation
+- cite the project in academic work with proper attribution (no redistribution of the Software)
+
+3) PROHIBITED ACTIVITY (NO-USE)
+Unless you have explicit written permission from the copyright holder, you may NOT:
+- use the Software in whole or in part
+- run or execute any code in this repository
+- use any trained weights (LoRA) or model artifacts
+- reproduce, copy, or redistribute any portion of the Software
+- create derivative works or modified versions
+- publish the Software or any substantial portion of it elsewhere
+- use the Software for commercial purposes or as part of any product/service
+
+4) OWNERSHIP
+The Software is owned by the copyright holder.
+No rights, title, or interest are transferred to you under this license.
+No patent rights are granted.
+All rights not expressly granted are reserved.
+
+5) ENFORCEMENT
+Unauthorized use may constitute copyright infringement and other violations.
+The copyright holder may pursue legal remedies, including injunctive relief and damages,
+to the maximum extent permitted by law.
+
+6) DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+AND NON-INFRINGEMENT. YOU ASSUME ALL RISK ARISING FROM USE (IF ANY).
+
+7) LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH
+THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+8) CONTACT FOR PERMISSION
+If you want permission for any use (including running, modifying, or redistribution), contact:
+Muni Balaji Ambiti
+munibalajiambiti@gmail.com
+
+---
+By accessing this repository, you acknowledge that you have read and understood this license and agree to its terms.

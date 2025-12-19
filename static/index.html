@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>AI Style Studio - UltraStyleXL</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+    <header class="top-bar">
+        <div class="title-block">
+            <h1>AI Style Studio</h1>
+            <p class="subtitle">UltraStyleXL – Portrait Stylization with SDXL + LoRA</p>
+        </div>
+        <div class="owner-block">
+            
+            <p><strong>Muni Balaji Ambiti</strong></p>
+            <p>Student ID: 1223421</p>
+            <p>Masters in Computer Science</p>
+            <p>University of Bridgeport</p>
+        </div>
+    </header>
+
+    <main class="page-layout">
+        <!-- LEFT: Controls -->
+        <section class="panel controls-panel">
+            <h2>1. Upload & Configure</h2>
+
+            <div class="form-group">
+                <label for="image-input">Portrait Image</label>
+                <input type="file" id="image-input" accept="image/*" />
+                <p class="hint">
+                    For best results: front-facing, neutral background, soft lighting, no heavy shadows or occlusions.
+                </p>
+            </div>
+
+            <div class="form-group">
+                <label for="style-select">Style</label>
+                <select id="style-select">
+                    <option value="ghibli">Studio Ghibli Portrait</option>
+                    <option value="popart">1960s Pop-Art</option>
+                    <option value="cyberpunk">Cyberpunk Neon Portrait</option>
+                    <option value="all">All 3 Styles</option>
+                </select>
+                <p class="hint" id="style-hint">
+                    In “All 3 Styles” mode, each style uses its own locked default settings.
+                </p>
+            </div>
+
+            <div class="slider-group">
+                <div class="form-group">
+                    <label for="strength-slider">
+                        Strength <span id="strength-value"></span>
+                    </label>
+                    <input
+                        type="range"
+                        id="strength-slider"
+                        min="0.1"
+                        max="1.0"
+                        step="0.01"
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="steps-slider">
+                        Steps <span id="steps-value"></span>
+                    </label>
+                    <input
+                        type="range"
+                        id="steps-slider"
+                        min="10"
+                        max="80"
+                        step="1"
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="guidance-slider">
+                        Guidance Scale <span id="guidance-value"></span>
+                    </label>
+                    <input
+                        type="range"
+                        id="guidance-slider"
+                        min="1.0"
+                        max="15.0"
+                        step="0.1"
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="seed-input">
+                        Seed
+                    </label>
+                    <input
+                        type="number"
+                        id="seed-input"
+                        value="42"
+                    />
+                </div>
+            </div>
+
+            <div class="button-row">
+                <button id="generate-btn">Generate Style</button>
+                <span id="status-text"></span>
+            </div>
+        </section>
+
+        <!-- RIGHT: Previews -->
+        <section class="panel preview-panel">
+            <h2>2. Preview & Download</h2>
+
+            <div id="preview-grid">
+
+                <div class="preview-card" id="card-ghibli">
+                    <h3>Ghibli</h3>
+                    <div class="preview-image-wrapper">
+                        <img id="preview-ghibli" alt="Ghibli preview" />
+                    </div>
+                    <button class="download-btn" data-style="ghibli">Download</button>
+                </div>
+
+                <div class="preview-card" id="card-popart">
+                    <h3>Pop-Art</h3>
+                    <div class="preview-image-wrapper">
+                        <img id="preview-popart" alt="Pop-Art preview" />
+                    </div>
+                    <button class="download-btn" data-style="popart">Download</button>
+                </div>
+
+                <div class="preview-card" id="card-cyberpunk">
+                    <h3>Cyberpunk</h3>
+                    <div class="preview-image-wrapper">
+                        <img id="preview-cyberpunk" alt="Cyberpunk preview" />
+                    </div>
+                    <button class="download-btn" data-style="cyberpunk">Download</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>UltraStyleXL · SDXL + LoRA · Local Demo</p>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
